@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOUR'S IMPORTANCE</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(120deg, #ffdde1, #ee9ca7);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      animation: fadeIn 2s ease;
+    }
+
+    .glow-name {
+      font-size: 3rem;
+      color: #ff2f7d;
+      font-weight: 700;
+      text-shadow: 0 0 10px #ff2f7d, 0 0 20px #ff85b3, 0 0 30px #ffb3c6;
+      animation: glowName 2s infinite alternate;
+      margin-bottom: 20px;
+    }
+
+    .scroll-down {
+      font-size: 1rem;
+      animation: bounce 2s infinite;
+    }
+
+    section {
+      padding: 80px 10%;
+      animation: slideUp 1.2s ease;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 40px;
+      color: #8b0037;
+    }
+
+    .memories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+      transition: transform 0.4s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .activities {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .activity {
+      background: #fff;
+      width: 280px;
+      padding: 25px;
+      border-radius: 20px;
+      text-align: center;
+      cursor: pointer;
+      animation: float 3s ease-in-out infinite;
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    .activity h4 {
+      color: #8b0037;
+      margin-bottom: 10px;
+    }
+
+    /* Hidden message */
+    .hidden-message {
+      display: none;
+      margin-top: 15px;
+      color: #b1004b;
+      font-weight: 500;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .secret-card.active .hidden-message {
+      display: block;
+    }
+
+    .love-note {
+      background: rgba(255,255,255,0.85);
+      border-radius: 25px;
+      padding: 40px;
+      max-width: 700px;
+      margin: auto;
+      text-align: center;
+      animation: glow 2s infinite alternate;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px;
+      color: #fff;
+    }
+
+    /* Animations */
+    @keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+    @keyframes slideUp { from {transform:translateY(40px); opacity:0;} to {transform:translateY(0); opacity:1;} }
+    @keyframes bounce { 0%,100%{transform:translateY(0);} 50%{transform:translateY(10px);} }
+    @keyframes float { 0%,100%{transform:translateY(0);} 50%{transform:translateY(-10px);} }
+    @keyframes glow { from{box-shadow:0 0 15px #ff9abf;} to{box-shadow:0 0 30px #ff4f9a;} }
+    @keyframes glowName {
+      from { text-shadow: 0 0 10px #ff2f7d; }
+      to { text-shadow: 0 0 30px #ff85b3; }
+    }
+
+    /* Candle glow */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at center, rgba(255,200,150,0.15), rgba(0,0,0,0.4));
+      pointer-events: none;
+      animation: candle 4s ease-in-out infinite alternate;
+    }
+
+    @keyframes candle {
+      from { opacity: 0.6; }
+      to { opacity: 0.85; }
+    }
+
+    /* Hearts */
+    .heart {
+      position: fixed;
+      font-size: 20px;
+      animation: floatUp 3s ease forwards;
+      pointer-events: none;
+    }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-120px); opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+  <source src="your-song.mp3" type="audio/mpeg">
+</audio>
+
+<header>
+  <div class="glow-name">ADITYA SARAF</div>
+  <div class="scroll-down">⬇ Scroll to feel the love ⬇</div>
+</header>
+
+<section>
+  <h2 class="section-title">Captured Moments 📸</h2>
+
+  <div class="memories">
+    <div class="card">
+      <img src="photo1.jpg" style="width:100%; border-radius:15px;">
+      <h3>Soft Smiles</h3>
+      <p>You and your childishness — I love it.</p>
+    </div>
+
+    <div class="card">
+      <img src="photo2.jpg" style="width:100%; border-radius:15px;">
+      <h3>Endless Love</h3>
+      <p>Whenever I look at you, time stops.</p>
+    </div>
+
+    <div class="card">
+      <img src="photo3.jpg" style="width:100%; border-radius:15px;">
+      <h3>My Safe Place</h3>
+      <p>Love captured in one frame.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">Little Romantic Surprise ✨</h2>
+
+  <div class="activities">
+    <div class="activity secret-card">
+      <h4>💌 Open when you are tangled in your thinking and feeling low</h4>
+
+      <p class="hidden-message">
+        Even on your hardest days, remember this —  
+        you are deeply loved, endlessly valued,  
+        and never alone.  
+        I’m always right here with you 🤍
+      </p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title">From Me to You 💕</h2>
+
+  <div class="love-note">
+    <p>
+      Bunny,<br><br>
+      This page holds pieces of my heart — smiles we shared, moments we lived,
+      and dreams I see with you.<br><br>
+      I didn’t need a reason to make this…  
+      I just wanted you to know how incredibly special you are to me.<br><br>
+      Always yours, in every lifetime ❤️
+    </p>
+  </div>
+</section>
+
+<footer>
+  Made only for you ✨ | Love beyond 2025
+</footer>
+
+<script>
+  // Hearts on click
+  document.addEventListener("click", function(e) {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerText = "❤";
+    heart.style.left = e.clientX + "px";
+    heart.style.top = e.clientY + "px";
+    heart.style.color = ["#ff4f9a", "#ff85b3", "#ffd1dc"][Math.floor(Math.random() * 3)];
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 3000);
+  });
+
+  // Toggle secret message
+  const secrets = document.querySelectorAll(".secret-card");
+  secrets.forEach(card => {
+    card.addEventListener("click", () => {
+      card.classList.toggle("active");
+    });
+  });
+</script>
+
+</body>
+</html>
